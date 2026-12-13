@@ -1,2 +1,3 @@
-# robot-cts-projects-with-code
-Robot CTS GitHub connector fixtures
+# robot-cts-projects fixture
+
+Fixture of github/06.projects.
